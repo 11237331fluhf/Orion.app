@@ -61,3 +61,4 @@ class MainActivity : Activity() {
         tela.addView(HorizontalScrollView(this).apply { addView(fileira) })
     }
 }
+secao(tela, "Animações livres", listOf("Big Buck Bunny", "Sintel", "Tears of Steel"), "#1E3A8A")
