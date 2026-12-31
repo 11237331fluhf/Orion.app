@@ -1,10 +1,5 @@
 package com.orion.app
-tela.addView(texto("ORION", 30f))
 
-secao(tela, "Lançamentos", listOf("Nome 1", "Nome 2"), "#1E3A8A")
-// outras seções aqui
-
-setContentView(...)
 import android.app.Activity
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
@@ -25,6 +20,10 @@ class MainActivity : Activity() {
         }
         tela.addView(texto("ORION", 30f))
 
+        secao(tela, "Lançamentos", listOf("Nome 1", "Nome 2"), "#1E3A8A")
+// outras seções aqui
+
+setContentView(...)
         secao(tela, "Lançamentos", listOf("Filme A", "Filme B", "Filme C", "Filme D"), "#1E3A8A")
         secao(tela, "Ação", listOf("Filme E", "Filme F", "Filme G", "Filme H"), "#7F1D1D")
         secao(tela, "Comédia", listOf("Filme I", "Filme J", "Filme K", "Filme L"), "#14532D")
