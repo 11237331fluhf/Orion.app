@@ -1,5 +1,10 @@
 package com.orion.app
+tela.addView(texto("ORION", 30f))
 
+secao(tela, "Lançamentos", listOf("Nome 1", "Nome 2"), "#1E3A8A")
+// outras seções aqui
+
+setContentView(...)
 import android.app.Activity
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
